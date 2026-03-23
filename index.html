@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarasani Raghu Rami Reddy - Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10b981', /* emerald-500 */
+                        secondary: '#3b82f6', /* blue-500 */
+                        base: '#0f172a', /* slate-900 */
+                        page: '#020617', /* slate-950 */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="Style.css">
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body class="bg-page text-slate-300 font-sans antialiased overflow-x-hidden selection:bg-primary selection:text-white relative">
+
+    <!-- Particles Background -->
+    <div id="particles-js" class="fixed inset-0 -z-20 pointer-events-none opacity-40"></div>
+
+    <!-- Background Gradients -->
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-primary/20 blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-secondary/20 blur-[120px]"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 top-0 transition-all duration-300 py-4">
+        <div class="container mx-auto px-6 max-w-6xl flex justify-between items-center relative">
+            <a href="#" class="text-2xl font-heading font-bold text-white tracking-widest bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
+                Portfolio<span class="text-primary">.</span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex space-x-8 text-sm font-medium">
+                <li><a href="#home" class="nav-link hover:text-primary transition-colors">Home</a></li>
+                <li><a href="#about" class="nav-link hover:text-primary transition-colors">About</a></li>
+                <li><a href="#skills" class="nav-link hover:text-primary transition-colors">Skills</a></li>
+                <li><a href="#projects" class="nav-link hover:text-primary transition-colors">Projects</a></li>
+                <li><a href="#education" class="nav-link hover:text-primary transition-colors">Education</a></li>
+                <li><a href="#activities" class="nav-link hover:text-primary transition-colors">Activities</a></li>
+                <li><a href="#training" class="nav-link hover:text-primary transition-colors">Training</a></li>
+                <li><a href="#contact" class="nav-link hover:text-primary transition-colors">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-slate-300 hover:text-white focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="fixed inset-0 bg-base/95 backdrop-blur-xl z-40 flex flex-col items-center justify-center space-y-8 text-xl font-heading font-semibold translate-x-full transition-transform duration-300 md:hidden">
+            <button id="close-menu-btn" class="absolute top-6 right-6 text-3xl text-slate-300 hover:text-white">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="#home" class="mobile-link hover:text-primary transition-colors">Home</a>
+            <a href="#about" class="mobile-link hover:text-primary transition-colors">About</a>
+            <a href="#skills" class="mobile-link hover:text-primary transition-colors">Skills</a>
+            <a href="#projects" class="mobile-link hover:text-primary transition-colors">Projects</a>
+            <a href="#education" class="mobile-link hover:text-primary transition-colors">Education</a>
+            <a href="#activities" class="mobile-link hover:text-primary transition-colors">Activities</a>
+            <a href="#training" class="mobile-link hover:text-primary transition-colors">Training</a>
+            <a href="#contact" class="mobile-link hover:text-primary transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 pb-12 relative">
+        <div class="container mx-auto px-6 max-w-6xl flex flex-col-reverse md:flex-row items-center gap-12">
+            <div class="w-full md:w-3/5 text-center md:text-left" data-aos="fade-right" data-aos-duration="1000">
+                <h2 class="text-primary font-medium tracking-wide mb-2">Hello, I'm</h2>
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-white mb-4 leading-tight">
+                    Tarasani Raghu <br/> Rami Reddy
+                </h1>
+                <h3 class="text-xl md:text-2xl text-slate-400 font-medium mb-6">
+                    Aspiring Data Analyst <span class="text-primary mx-2">|</span> Python <span class="text-secondary mx-2">|</span> Power BI <span class="text-primary mx-2">|</span> Data Visualization
+                </h3>
+                <p class="text-slate-400 mb-8 max-w-2xl text-lg leading-relaxed">
+                    Passionate about analyzing data and building insights using Python, Excel, Power BI, and Tableau. I transform raw data into meaningful stories to drive decision-making.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                    <a href="https://drive.google.com/uc?export=download&id=19UYST3IPY3GRaplB-uXLBfUaeftTuolP" target="_blank" class="btn-primary w-full sm:w-auto px-8 py-3 rounded-full font-medium text-white bg-gradient-to-r from-primary to-emerald-600 hover:shadow-lg hover:shadow-primary/30 transition-all flex items-center justify-center gap-2">
+                        Download Resume <i class="fas fa-download"></i>
+                    </a>
+                    <a href="#projects" class="w-full sm:w-auto px-8 py-3 rounded-full font-medium text-white border border-slate-700 hover:border-slate-500 hover:bg-slate-800 transition-all flex items-center justify-center gap-2">
+                        View Projects <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <!-- Social Icons -->
+                <div class="mt-10 flex items-center justify-center md:justify-start gap-6">
+                    <a href="https://linkedin.com/in/raghuramireddy-tarasani" target="_blank" class="social-icon text-2xl text-slate-400 hover:text-[#0077b5] transition-colors"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Raghuramireddytarsani" target="_blank" class="social-icon text-2xl text-slate-400 hover:text-white transition-colors"><i class="fab fa-github"></i></a>
+                    <a href="mailto:raghuramireddytarasani@gmail.com" class="social-icon text-2xl text-slate-400 hover:text-primary transition-colors"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="w-full md:w-2/5 flex justify-center" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 hero-image-container">
+                    <!-- Glowing blob behind image placeholder -->
+                    <div class="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-full opacity-60 blur-2xl animate-pulse-slow"></div>
+                    <div class="absolute inset-2 bg-base rounded-full border-2 border-slate-800 flex items-center justify-center overflow-hidden z-10 p-1">
+                        <!-- Replace with actual user image -->
+                        <div class="w-full h-full bg-slate-800 rounded-full flex items-center justify-center text-slate-500 flex-col">
+                             <i class="fas fa-chart-pie text-6xl mb-4 bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary"></i>
+                        </div>
+                    </div>
+                    <!-- Floating Data Icons -->
+                    <div class="absolute top-0 left-4 w-12 h-12 bg-base shadow-lg shadow-black/50 rounded-xl flex items-center justify-center border border-slate-700 text-primary animate-float z-20">
+                        <i class="fab fa-python text-2xl"></i>
+                    </div>
+                    <div class="absolute bottom-10 right-0 w-12 h-12 bg-base shadow-lg shadow-black/50 rounded-xl flex items-center justify-center border border-slate-700 text-[#f2c811] animate-float-delayed z-20">
+                        <i class="fas fa-chart-bar text-xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="section-title text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-4">About Me</h2>
+                <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="glass-card p-8 md:p-12 rounded-2xl md:w-3/4 mx-auto relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <!-- Deco element -->
+                <div class="absolute -right-16 -top-16 w-32 h-32 bg-primary/20 rounded-full blur-2xl pointer-events-none"></div>
+                
+                <p class="text-lg md:text-xl text-slate-300 leading-relaxed text-center font-light relative z-10">
+                    I am a highly motivated <span class="text-white font-medium">B.Tech Computer Science and Engineering</span> student at <span class="text-primary font-medium">Lovely Professional University</span>. My core academic and personal interest lies deeply in <span class="text-secondary font-medium">Data Analytics</span>, <span class="text-[#f2c811] font-medium">Python programming</span>, and visual storytelling through data. I have a strong foundation in algorithmic problem solving and love transforming raw, unstructured datasets into intuitive dashboards using tools like Power BI and Tableau. I'm actively seeking opportunities to apply my analytical thinking and drive impactful data-driven decisions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 relative bg-base/30">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="section-title text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-4">Core Skills</h2>
+                <div class="h-1 w-20 bg-secondary mx-auto rounded-full"></div>
+                <p class="text-slate-400 mt-4 max-w-2xl mx-auto">My technical toolkit for building insights and full-stack solutions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Programming Category -->
+                <div class="glass-card p-6 rounded-2xl hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-semibold text-white">Programming</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">Python</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-blue-500 to-[#f2c811] h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">C</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-blue-500 h-2 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">DSA</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-blue-400 h-2 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Tools Category -->
+                <div class="glass-card p-6 rounded-2xl hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-semibold text-white">Data Tools</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">MySQL</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-emerald-500 h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">Excel</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-emerald-400 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">Power BI / Tableau</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-emerald-500 to-yellow-500 h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Web Category -->
+                <div class="glass-card p-6 rounded-2xl hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-orange-500/20 text-orange-400 flex items-center justify-center">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-semibold text-white">Web Tech</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">HTML5</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-orange-500 h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">CSS3</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-blue-500 h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1"><span class="text-slate-300 font-medium">Basic JS</span></div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-yellow-400 h-2 rounded-full" style="width: 60%"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="glass-card p-6 rounded-2xl hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-semibold text-white">Soft Skills</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-full text-sm text-slate-300">Analytical Thinking</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-full text-sm text-slate-300">Communication</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-full text-sm text-slate-300">Team Collaboration</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Summer Training Section -->
+    <section id="training" class="py-20 relative">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="section-title text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-4">Summer Training</h2>
+                <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="glass-card p-8 md:p-12 rounded-2xl md:w-3/4 mx-auto relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <!-- Deco element -->
+                <div class="absolute -left-16 -bottom-16 w-32 h-32 bg-primary/20 rounded-full blur-2xl pointer-events-none"></div>
+
+                <div class="flex items-start gap-6 mb-6">
+                    <div class="w-16 h-16 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center text-2xl shrink-0">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-lg md:text-xl text-slate-300 leading-relaxed font-light relative z-10 mb-6">
+                            Completed summer training in Data Science, gaining hands-on experience in Python, data analysis, and visualization tools.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 bg-blue-500/20 text-blue-400 rounded-full text-sm font-medium">Python</span>
+                            <span class="px-4 py-2 bg-emerald-500/20 text-emerald-400 rounded-full text-sm font-medium">Excel</span>
+                            <span class="px-4 py-2 bg-purple-500/20 text-purple-400 rounded-full text-sm font-medium">Power BI</span>
+                            <span class="px-4 py-2 bg-orange-500/20 text-orange-400 rounded-full text-sm font-medium">Tableau</span>
+                        </div>
+                        <a href="https://drive.google.com/uc?export=download&id=127R5Z0x2fkjqWYrP2zBPLQPu37wDqjtX" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-emerald-400 transition-colors mt-4">
+                            View Certificate <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 relative">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="section-title text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-4">Featured Projects</h2>
+                <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1 -->
+                <div class="project-card group glass-card rounded-2xl overflow-hidden flex flex-col h-full" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
+                        <!-- Abstract Representation since no images are provided -->
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-900/50 to-slate-900 overflow-hidden">
+                             <i class="fas fa-book-reader text-6xl text-blue-500/30 absolute -right-4 -bottom-4 rotate-12"></i>
+                        </div>
+                        <i class="fas fa-chart-line text-5xl text-blue-400 relative z-10 group-hover:scale-110 transition-transform duration-500"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex gap-2 mb-3">
+                            <span class="text-xs font-semibold px-2 py-1 bg-blue-500/20 text-blue-400 rounded">Python</span>
+                            <span class="text-xs font-semibold px-2 py-1 bg-emerald-500/20 text-emerald-400 rounded">Excel</span>
+                            <span class="text-xs font-semibold px-2 py-1 bg-purple-500/20 text-purple-400 rounded">EDA</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-white mb-2 group-hover:text-primary transition-colors">Insightful Pages</h3>
+                        <p class="text-slate-400 text-sm mb-4 flex-1">
+                            Analyzed public library engagement using multi-year datasets. Performed extensive exploratory data analysis to uncover community reading patterns and resource utilization.
+                        </p>
+                        <a href="https://github.com/Raghuramireddytarsani/Insightful-Pages-Analyzing-Public-Library-Engagement" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-emerald-400 transition-colors">
+                            View Details <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card group glass-card rounded-2xl overflow-hidden flex flex-col h-full" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
+                        <div class="absolute inset-0 bg-gradient-to-br from-emerald-900/50 to-slate-900 overflow-hidden">
+                            <i class="fas fa-user-graduate text-6xl text-emerald-500/30 absolute -left-4 top-4 -rotate-12"></i>
+                        </div>
+                        <i class="fas fa-chart-pie text-5xl text-emerald-400 relative z-10 group-hover:scale-110 transition-transform duration-500"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex gap-2 mb-3">
+                            <span class="text-xs font-semibold px-2 py-1 bg-blue-500/20 text-blue-400 rounded">Python</span>
+                            <span class="text-xs font-semibold px-2 py-1 bg-emerald-500/20 text-emerald-400 rounded">Excel</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-white mb-2 group-hover:text-primary transition-colors">Student Placement Analytics</h3>
+                        <p class="text-slate-400 text-sm mb-4 flex-1">
+                            Analyzed university placement datasets to identify key trends and factors affecting student employability and compensation packages.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-medium text-primary hover:text-emerald-400 transition-colors">
+                            View Details <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card group glass-card rounded-2xl overflow-hidden flex flex-col h-full" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
+                        <div class="absolute inset-0 bg-gradient-to-br from-orange-900/50 to-slate-900 overflow-hidden">
+                             <i class="fas fa-laptop-code text-6xl text-orange-500/30 absolute right-10 bottom-4 rotate-6"></i>
+                        </div>
+                        <i class="fas fa-star text-5xl text-orange-400 relative z-10 group-hover:scale-110 transition-transform duration-500"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex gap-2 mb-3">
+                            <span class="text-xs font-semibold px-2 py-1 bg-orange-500/20 text-orange-400 rounded">HTML</span>
+                            <span class="text-xs font-semibold px-2 py-1 bg-blue-400/20 text-blue-300 rounded">CSS</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-white mb-2 group-hover:text-primary transition-colors">Book Review Hub</h3>
+                        <p class="text-slate-400 text-sm mb-4 flex-1">
+                            Developed a responsive front-end website for a book recommendation system. Includes intuitive features for user ratings, reviews, and browsing book details.
+                        </p>
+                        <a href="https://github.com/Raghuramireddytarsani/HTML-Project" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-emerald-400 transition-colors">
+                            View Details <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section id="education" class="py-20 relative bg-base/30">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Education Timeline -->
+                <div data-aos="fade-right">
+                    <div class="flex items-center gap-4 mb-10">
+                        <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xl">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h2 class="text-3xl font-heading font-bold text-white">Education</h2>
+                    </div>
+
+                    <div class="relative border-l-2 border-slate-700 ml-6 pl-8 pb-10">
+                        <div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-2 shadow-[0_0_10px_rgba(16,185,129,0.8)]"></div>
+                        <h4 class="text-xl font-bold text-white mb-1">B.Tech Computer Science and Engineering</h4>
+                        <h5 class="text-lg text-slate-300 mb-2">Lovely Professional University</h5>
+                        <p class="text-primary font-medium mb-3">CGPA: 6.11 <span class="text-slate-500 text-sm ml-2 font-normal">| Expected 2024</span></p>
+                        <p class="text-slate-400 text-sm">Focused on core computer science subjects, programming, and specialized in data structures and analytics fundamentals.</p>
+                    </div>
+
+                    <div class="relative border-l-2 border-slate-700 ml-6 pl-8 pb-10">
+                        <div class="absolute w-4 h-4 bg-secondary rounded-full -left-[9px] top-2 shadow-[0_0_10px_rgba(59,130,246,0.8)]"></div>
+                        <h4 class="text-xl font-bold text-white mb-1">Intermediate Education</h4>
+                        <h5 class="text-lg text-slate-300 mb-2">State Board of Intermediate Education</h5>
+                        <p class="text-secondary font-medium mb-3">Percentage: 80.3% <span class="text-slate-500 text-sm ml-2 font-normal">| 2023</span></p>
+                        <p class="text-slate-400 text-sm">Studied Mathematics, Physics, and Chemistry (MPC) with a strong foundation in analytical problem-solving.</p>
+                    </div>
+
+                    <div class="relative border-l-2 border-slate-700 ml-6 pl-8 pb-4">
+                        <div class="absolute w-4 h-4 bg-[#f2c811] rounded-full -left-[9px] top-2 shadow-[0_0_10px_rgba(242,200,17,0.8)]"></div>
+                        <h4 class="text-xl font-bold text-white mb-1">Secondary Schooling (10th Grade)</h4>
+                        <h5 class="text-lg text-slate-300 mb-2">State Board of Secondary Education</h5>
+                        <p class="text-[#f2c811] font-medium mb-3">CGPA: 10.0 <span class="text-slate-500 text-sm ml-2 font-normal">| 2021</span></p>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div data-aos="fade-left">
+                    <div class="flex items-center gap-4 mb-10">
+                        <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary text-xl">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h2 class="text-3xl font-heading font-bold text-white">Certifications</h2>
+                    </div>
+
+                    <div class="space-y-4">
+                        <a href="https://drive.google.com/uc?export=download&id=1Ys8WmM_Dn6EPX8To93DW-c58cgX7GHgs" target="_blank" class="glass-card p-4 rounded-xl flex items-center justify-between gap-4 hover:border-emerald-500/50 hover:bg-slate-800/50 transition-all group block">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 text-emerald-400"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <h4 class="text-white font-medium group-hover:text-emerald-400 transition-colors">ChatGPT Prompt Engineering</h4>
+                                    <p class="text-sm text-slate-400">Infosys <span class="mx-2 text-slate-600">|</span> 2025</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-external-link-alt text-slate-500 group-hover:text-emerald-400 transition-colors"></i>
+                        </a>
+
+                        <a href="https://infyspringboard.onwingspan.com/web/en/page/certificate" target="_blank" class="glass-card p-4 rounded-xl flex items-center justify-between gap-4 hover:border-emerald-500/50 hover:bg-slate-800/50 transition-all group block">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 text-emerald-400"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <h4 class="text-white font-medium group-hover:text-emerald-400 transition-colors">Computational Theory</h4>
+                                    <p class="text-sm text-slate-400">Infosys <span class="mx-2 text-slate-600">|</span> 2025</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-external-link-alt text-slate-500 group-hover:text-emerald-400 transition-colors"></i>
+                        </a>
+
+                        <a href="https://drive.google.com/uc?export=download&id=1-dHlQRb2nu10kiYhB28xkvCexFGPiyKC" target="_blank" class="glass-card p-4 rounded-xl flex items-center justify-between gap-4 hover:border-blue-500/50 hover:bg-slate-800/50 transition-all group block">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 text-blue-400"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <h4 class="text-white font-medium group-hover:text-blue-400 transition-colors">Introduction to Hardware and OS</h4>
+                                    <p class="text-sm text-slate-400">IBM <span class="mx-2 text-slate-600">|</span> 2024</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-external-link-alt text-slate-500 group-hover:text-blue-400 transition-colors"></i>
+                        </a>
+
+                        <a href="https://drive.google.com/uc?export=download&id=1JQF01VyDIDDN8wX6BhG97IVr1hwQntf7" target="_blank" class="glass-card p-4 rounded-xl flex items-center justify-between gap-4 hover:border-blue-500/50 hover:bg-slate-800/50 transition-all group block">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 text-blue-400"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <h4 class="text-white font-medium group-hover:text-blue-400 transition-colors">Fundamentals of Network Communication</h4>
+                                    <p class="text-sm text-slate-400">Coursera <span class="mx-2 text-slate-600">|</span> 2024</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-external-link-alt text-slate-500 group-hover:text-blue-400 transition-colors"></i>
+                        </a>
+
+                        <a href="https://infyspringboard.onwingspan.com/web/en/page/certificate" target="_blank" class="glass-card p-4 rounded-xl flex items-center justify-between gap-4 hover:border-emerald-500/50 hover:bg-slate-800/50 transition-all group block">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 text-emerald-400"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <h4 class="text-white font-medium group-hover:text-emerald-400 transition-colors">HR Management Changes</h4>
+                                    <p class="text-sm text-slate-400">Infosys <span class="mx-2 text-slate-600">|</span> 2023</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-external-link-alt text-slate-500 group-hover:text-emerald-400 transition-colors"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Extra-Curricular Activities Section -->
+    <section id="activities" class="py-20 relative bg-base/30">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="section-title text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-4">Extra-Curricular Activities</h2>
+                <div class="h-1 w-20 bg-secondary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="glass-card p-8 md:p-12 rounded-2xl md:w-3/4 mx-auto relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                <!-- Deco element -->
+                <div class="absolute -right-16 -top-16 w-32 h-32 bg-secondary/20 rounded-full blur-2xl pointer-events-none"></div>
+
+                <div class="flex items-start gap-6 mb-6">
+                    <div class="w-16 h-16 rounded-full bg-purple-500/20 text-purple-400 flex items-center justify-center text-2xl shrink-0">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-lg md:text-xl text-slate-300 leading-relaxed font-light relative z-10">
+                            Worked as a freelance editor creating posters and videos for clients. Earned approximately ₹10,000 through freelancing projects. Gained experience in creativity, client handling, and content design.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="section-title text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-4">Get In Touch</h2>
+                <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+                <p class="text-slate-400 mt-4 max-w-xl mx-auto">Open for entry-level data analyst opportunities. Feel free to reach out to me for any queries or collaborations!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-10">
+                <!-- Contact Info -->
+                <div class="md:col-span-2 space-y-6" data-aos="fade-right">
+                    <div class="glass-card p-6 rounded-2xl flex items-center gap-5">
+                        <div class="w-12 h-12 rounded-full bg-primary/20 text-primary flex items-center justify-center text-xl shrink-0">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="overflow-hidden">
+                            <h4 class="text-slate-400 text-sm mb-1">Email</h4>
+                            <a href="mailto:raghuramireddytarasani@gmail.com" class="text-white font-medium hover:text-primary transition-colors truncate block">raghuramireddytarasani@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex items-center gap-5">
+                        <div class="w-12 h-12 rounded-full bg-secondary/20 text-secondary flex items-center justify-center text-xl shrink-0">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-slate-400 text-sm mb-1">Phone</h4>
+                            <a href="tel:9392814674" class="text-white font-medium hover:text-secondary transition-colors">+91 9392814674</a>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex items-center gap-5">
+                        <div class="w-12 h-12 rounded-full bg-blue-600/20 text-blue-500 flex items-center justify-center text-xl shrink-0">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="overflow-hidden">
+                            <h4 class="text-slate-400 text-sm mb-1">LinkedIn</h4>
+                            <a href="https://linkedin.com/in/raghuramireddy-tarasani" target="_blank" class="text-white font-medium hover:text-blue-400 transition-colors truncate block">linkedin.com/in/raghuramireddy-tarasani</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="md:col-span-3 glass-card p-8 rounded-2xl" data-aos="fade-left">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-slate-400 mb-2">Your Name</label>
+                                <input type="text" id="name" class="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="John Doe" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-slate-400 mb-2">Your Email</label>
+                                <input type="email" id="email" class="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-slate-400 mb-2">Subject</label>
+                            <input type="text" id="subject" class="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="Job Opportunity" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-slate-400 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none" placeholder="Hello, I'd like to talk about..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-gradient-to-r from-primary to-emerald-600 hover:from-primary hover:to-primary text-white font-medium rounded-lg shadow-lg hover:shadow-primary/30 transition-all flex items-center justify-center gap-2">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-base border-t border-slate-800 py-10">
+        <div class="container mx-auto px-6 max-w-6xl flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-2xl font-heading font-bold tracking-widest bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
+                TRRR<span class="text-primary">.</span>
+            </div>
+            <p class="text-slate-500 text-sm text-center md:text-left">
+                &copy; <span id="current-year"></span> Tarasani Raghu Rami Reddy. All rights reserved.
+            </p>
+            <div class="flex items-center gap-4">
+                <a href="https://linkedin.com/in/raghuramireddy-tarasani" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-[#0077b5] hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/Raghuramireddytarsani" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-slate-700 hover:text-white transition-colors"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="Js script.js"></script>
+</body>
+</html>
